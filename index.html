@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="/css/index-e2dc73cb34100be3a597a36cc2e309209db20348898b707b4c593d5f5158a482.css" />
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  document.querySelectorAll(".carousel").forEach((carousel) => {
+    let currentIndex = 0;
+    const images = JSON.parse(carousel.dataset.images);
+    const titles = JSON.parse(carousel.dataset.titles);
+    const descriptionText = carousel.dataset.description;
+
+    const imgElement = carousel.querySelector(".carousel-img");
+    const titleElement = carousel.querySelector(".carousel-title");
+    const descriptionElement = carousel.querySelector(".carousel-description");
+    const prevBtn = carousel.querySelector(".prev");
+    const nextBtn = carousel.querySelector(".next");
+
+    function updateCarousel() {
+      if (currentIndex === images.length) {
+        imgElement.style.display = "none";
+        descriptionElement.style.display = "flex";
+        descriptionElement.textContent = descriptionText;
+        titleElement.textContent = titles[0] || "";
+      } else {
+        imgElement.style.display = "block";
+        imgElement.src = images[currentIndex];
+        descriptionElement.style.display = "none";
+        titleElement.textContent = titles[currentIndex] || "";
+      }
+    }
+
+    prevBtn.addEventListener("click", () => {
+      currentIndex = (currentIndex - 1 + images.length + 1) % (images.length + 1);
+      updateCarousel();
+    });
+
+    nextBtn.addEventListener("click", () => {
+      currentIndex = (currentIndex + 1) % (images.length + 1);
+      updateCarousel();
+    });
+
+    updateCarousel();
+  });
+});
+</script>
+<style>
+.carousel {
+  width: 600px;
+  margin: 20px auto;
+  font-family: 'Ysabeau', sans-serif;
+  text-align: left;
+  position: relative;
+}
+
+.carousel .content-container {
+  width: 100%;
+  height: 400px;
+  position: relative;
+  overflow: hidden;
+}
+
+.carousel .carousel-img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.carousel .carousel-title {
+  margin-top: 8px;
+  font-size: 18px;
+  padding-left: 5px;
+  color: black;
+  font-weight: 500;
+}
+
+.carousel .carousel-description {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  padding: 0 100px;
+  font-family: 'Anuphan', sans-serif;
+  font-size: 12px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  background-color: black;
+  color: white;
+  display: none;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.carousel button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  font-size: 40px;
+  cursor: pointer;
+  color: white;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+.carousel .prev,
+.carousel .next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  font-size: 40px;
+  cursor: pointer;
+  user-select: none;
+  color: white;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+
+  /* Fade effect */
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+.carousel .prev {
+  left: 10px;
+}
+
+.carousel .next {
+  right: 10px;
+}
+
+.carousel .content-container:hover .prev,
+.carousel .content-container:hover .next {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+}
+</style>
+
+
+
+
+<link href="https://fonts.googleapis.com" rel="preconnect" ><link href="https://fonts.gstatic.com" rel="preconnect" crossorigin ><link href="https://fonts.googleapis.com/css?family=Anuphan&display=swap" rel="stylesheet" ></head>
+<body id="iqeg"><div id="i9s5"></div><div id="iwdjb"><style> 
+  .hover-title {
+    font-size: 18px;
+    letter-spacing: 7px;
+    font-family: "Ysabeau", sans-serif;
+    cursor: pointer;
+    display: inline-block;
+    transition: all 0.3s ease;
+    color: #000;
+    position: relative; /* ✅ keep default — Silex can override this */
+  }
+
+  .hover-title .hover {
+    display: none;
+  }
+
+  .hover-title:hover .default {
+    display: none;
+  }
+
+  .hover-title:hover .hover {
+    display: inline;
+  }
+
+  /* ✅ Mobile + iPad: disable hover effect */
+  @media (max-width: 1024px) {
+    .hover-title .hover {
+      display: none !important;
+    }
+    .hover-title .default {
+      display: inline !important;
+    }
+  }
+
+  /* Smooth scroll behavior */
+  html {
+    scroll-behavior: smooth;
+  }
+</style>
+
+<div class="hover-title" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+  <span class="default">M/MORPH STUDIO</span>
+  <span class="hover">MODULAR MORPHING</span>
+</div>
+<div id="iiypy">Contact/Info</div></div><div class="carousel"
+     data-images='["https://i.ibb.co/0pJRYQgp/2.jpg","https://i.ibb.co/HLqJ3fV6/Allnew4.gif","https://i.ibb.co/zVtFtD9s/1.jpg","https://i.ibb.co/p657bp0W/3.jpg","https://i.ibb.co/spyd37Yw/5.jpg","https://i.ibb.co/kCJrHry/4.jpg"]'
+     data-titles='["35°","35°","35°","35°","35°","35°"]'
+     data-description="35° 
+Porcelain Tableware
+2014
+
+Inspired by the world of perception and illusion, this tableware illustrates a specific perspective.
+
+Applied from an angle of 35° the colour highlights the outer shape and a particular viewpoint. Depending on the viewers perspective the bright colour rises and brings another value to common tableware.">
+  <div class="content-container">
+    <img class="carousel-img" src="https://i.ibb.co/0pJRYQgp/2.jpg" alt="Carousel Image">
+    <div class="carousel-description"></div>
+    <button class="prev">‹</button>
+    <button class="next">›</button>
+  </div>
+  <div class="carousel-title">35°</div>
+</div>
+<div id="iek9p"></div><div class="carousel"
+     data-images='["https://i.ibb.co/LzBXCy55/1.jpg","https://i.ibb.co/nqmmgw6r/2.jpg"]'
+     data-titles='["Between Lines","Between Lines"]'
+     data-description="Between Lines
+Chair 
+2014
+
+BETWEEN LINES is a collaborative project involving the textile company Kvadrat and a Danish design school.
+The project aims to delve into Danish chair design by focusing on fundamental outlines. The design approach is minimalistic, utilizing just two lines to form a frame. Within this frame, the upholstery appears to float, creating an interdependence between the frame's lines as part of the overall structure.">
+  <div class="content-container">
+    <img class="carousel-img" src="https://i.ibb.co/LzBXCy55/1.jpg" alt="Carousel Image">
+    <div class="carousel-description"></div>
+    <button class="prev">‹</button>
+    <button class="next">›</button>
+  </div>
+  <div class="carousel-title">Between Lines</div>
+</div>
+<div id="izmgt"></div><div id="iqbf9"><span id="iioqd">Insert here your custom code</span></div></body>
+</html>
